@@ -20,12 +20,7 @@
 
 </div>
 
-<div align="center">
-    <video width="80%" controls>
-        <source src="https://sanbingyouyong.github.io/shapecraft/static/videos/ShapeCraft.mp4" type="video/mp4">
-        Your browser does not support the video tag.
-    </video>
-</div>
+![Teaser Image](teaser.png)
 
 ## 📚 Table of Contents
 
