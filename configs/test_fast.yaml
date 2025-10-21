@@ -1,0 +1,42 @@
+node_sampling:
+  paths: 1
+  steps: 2
+  earlystop_score: 9
+
+edge_sampling:
+  paths: 1
+  steps: 2
+  earlystop_score: 9
+
+global_sampling:
+  paths: 1
+  steps: 1
+  earlystop_score: 9
+
+max_error_fix_rounds: 2
+iter_verification_retry: 2
+use_wrapper_methods: true
+use_hierarchical_parsing: true
+use_bootstrapping: true
+
+models:
+  dag:
+    initia: gemini-2.0-flash
+    evalua: gemini-2.0-flash
+    update: gemini-2.0-flash
+
+  bbox:
+    coding: gemini-2.0-flash
+    evalua: gemini-2.0-flash
+
+  node:
+    coding: gemini-2.0-flash
+    evalua: gemini-2.0-flash
+
+  global_update:
+    coding: gemini-2.0-flash
+    evalua: gemini-2.0-flash
+
+  selection:
+    bbox: gemini-2.0-flash
+    node: gemini-2.0-flash

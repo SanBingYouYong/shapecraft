@@ -1,0 +1,29 @@
+[project]
+name = "shapecode"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "bpy==4.2.0",
+    "colorama>=0.4.6",
+    "dotenv>=0.9.9",
+    "fake-bpy-module-4-2>=20250130",
+    "ipython>=9.4.0",
+    "matplotlib>=3.10.3",
+    "numpy>=2.3.2",
+    "open3d>=0.19.0",
+    "openai>=1.97.1",
+    "opencv-python>=4.11.0.86",
+    "pandas>=2.3.1",
+    "pillow>=11.3.0",
+    "pyyaml>=6.0.2",
+    "scipy>=1.16.1",
+    "streamlit>=1.47.1",
+    "torch>=2.7.1",
+    "torchaudio>=2.7.1",
+    "torchvision>=0.22.1",
+    "tqdm>=4.67.1",
+    "transformers>=4.53.3",
+    "trimesh>=4.7.1",
+]

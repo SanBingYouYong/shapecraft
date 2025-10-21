@@ -1,0 +1,3 @@
+.env
+__pycache__
+docker/blender-4.2.9-linux-x64.tar.xz
