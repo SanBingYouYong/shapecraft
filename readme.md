@@ -30,31 +30,33 @@
 
 ## 🚀 Quick Start
 
-- Set up API keys in `.env` file: e.g. `GPT`, `GEMINI`, `deepseek`, `QWEN`, check `llm/llms.py` for env var retrieved;
-    - Set up blender path in `.env` file too under the name `BLENDER_EXE_` if you cannot call blender in terminal by simply writing `blender ...`
-- Use `python pipelines/run.py` to run experiments; configure different model choices from `./config` yaml files; currently what prompts to run is still left within `run.py`.
-- Dockerfile is available with pip install lines; Download blender 4.2.9 LTS tar.xz file from [here](https://www.blender.org/download/release/Blender4.2/blender-4.2.9-linux-x64.tar.xz) and put into `./docker`, then run `docker build -t shapecraft .`; it currently disabled dependencies needed to run on external datasets and evaluations for avoiding heavy packages;
-    - alternatively, pyproject.toml contains *every* dependencies if you would like to `uv sync`, but still, you need to install blender and set up the path.
+- Install dependencies with `uv sync` and `source .venv/bin/activate`, alternatively:
+    - Dockerfile is also available with `pip install` lines which you may reference;
+        - to use within docker image, download blender 4.2.9 LTS tar.xz (the blender version we used, any other versions with no major API change should also work) file from [here](https://www.blender.org/download/release/Blender4.2/blender-4.2.9-linux-x64.tar.xz) and put into `./docker`, then run `docker build -t shapecraft .` - you have to install Blender in some way anyways; 
+        - the Dockerfile currently commented out dependencies needed to run on external datasets and do evaluations to avoid heavy packages - yes, you, torch; 
+- Set up API keys for LLM queries in `.env` file: e.g. `GPT`, `GEMINI`, `deepseek` or `QWEN`, check `llm/llms.py` for env var retrieved;
+    - Set up blender path in `.env` file too under the name `BLENDER_EXE_` if you cannot call blender in terminal by simply calling `blender ...`;
+- Run experiments with `python pipelines/run.py`;
+    - configure different model choices from `./config` yaml files;
+    - currently what shape prompts to use is still left within `run.py` with plenty of examples.
 
 ## 🔍 Code Structure
 
-I personally apologize for not delivering the best code quality in this code base... but if you insist in looking into the details:
+> I personally apologize for not delivering the best code quality in this code base... but if you insist in looking into the details:
 
-- `pipelines/run.py` as main entry point.
-- `prompt` folder holds various prompts used.
-- `baselines` for running baseline experiments.
-- `evaluation` for calculating metrics.
-- `runs` the result folder with each run time-stamped.
-- `llm` the wrapper for llm queries.
-- `blends` holds blender files for automatic rendering set-ups. 
-- `code_snippets` folder hold processes that are dynamiclly concatenated to execute in blender.
-- `dag` the wrapper for our graph-based procedural shape representation.
-- `utils/consts.py` hold constant values like project root.
-- `chat_dump` and `vis` for visualization (e.g. chat histories).
+- `pipelines/run.py` as the main entry point;
+- `prompt` folder holds various prompts used;
+- `runs` the result folder with each run time-stamped;
+- `llm` the wrapper for llm queries - this later evolved into the [llms](https://github.com/SanBingYouYong/llms) "library/package/submodule";
+- `blends` holds blender files for automatic rendering set-ups;
+- `code_snippets` folder hold processes that are dynamiclly concatenated to execute in blender - if you used a different blender version, this is most likely the place that will go wrong due to API changes;
+- `dag` the wrapper for our graph-based procedural shape representation - a legacy abbr;
+- `utils/consts.py` hold constant values like project root;
+- `chat_dump` and `vis` for visualization (e.g. chat histories) - now also part of the [llms](https://github.com/SanBingYouYong/llms)'s functionality!
 
 
 ## 📄 BibTeX
-
+TODO: replace this arxiv preprint bibtex with actual NeurIPS 2025 bibtex. 
 ```
 @misc{zhang2025shapecraftllmagentsstructured,
       title={ShapeCraft: LLM Agents for Structured, Textured and Interactive 3D Modeling}, 
