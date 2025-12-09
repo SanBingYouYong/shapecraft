@@ -52,12 +52,16 @@
 - `code_snippets` folder hold processes that are dynamiclly concatenated to execute in blender - if you used a different blender version, this is most likely the place that will go wrong due to API changes;
 - `dag` the wrapper for our graph-based procedural shape representation - a legacy abbr;
 - `utils/consts.py` hold constant values like project root;
-- `chat_dump` and `vis` for visualization (e.g. chat histories) - now also part of the [llms](https://github.com/SanBingYouYong/llms)'s functionality!
+- `chat_dump` and `vis` for visualization (e.g. chat histories) - now also part of the [llms](https://github.com/SanBingYouYong/llms)' functionality!
 
+## 📜 License
+
+- **Code**: Licensed under the [MIT License](LICENSE)
+- **Paper & Documentation**: Licensed under [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ## 📄 BibTeX
-TODO: replace this arxiv preprint bibtex with actual NeurIPS 2025 bibtex. 
-```
+> TODO: will replace this arxiv preprint bibtex with actual NeurIPS 2025 bibtex. 
+```bibtex
 @misc{zhang2025shapecraftllmagentsstructured,
       title={ShapeCraft: LLM Agents for Structured, Textured and Interactive 3D Modeling}, 
       author={Shuyuan Zhang and Chenhan Jiang and Zuoou Li and Jiankang Deng},
