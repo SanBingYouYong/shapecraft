@@ -2,7 +2,7 @@
   <h2 align="center"><strong>[NeurIPS 2025] ShapeCraft:<br> LLM Agents for Structured, Textured and Interactive 3D Modeling</strong></h2>
 <p align="center">
     <a href="https://sanbingyouyong.github.io">Shuyuan Zhang</a><sup>1,*</sup>,
-    <a href="https://jiangchenhan.github.io/">Chenhan Jiang</a><sup>2,*</sup>,
+    <a href="https://jiangchenhan.github.io/">Chenhan Jiang</a><sup>2,*,†</sup>,
     <a href="https://leo9344.github.io/">Zuoou Li</a><sup>1</sup>,
     <a href="https://jiankangdeng.github.io">Jiankang Deng</a><sup>1,†</sup>
     <br>
