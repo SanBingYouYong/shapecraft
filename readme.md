@@ -60,15 +60,17 @@
 - **Paper & Documentation**: Licensed under [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ## 📄 BibTeX
-> TODO: will replace this arxiv preprint bibtex with actual NeurIPS 2025 bibtex. 
+
 ```bibtex
-@misc{zhang2025shapecraftllmagentsstructured,
-      title={ShapeCraft: LLM Agents for Structured, Textured and Interactive 3D Modeling}, 
-      author={Shuyuan Zhang and Chenhan Jiang and Zuoou Li and Jiankang Deng},
-      year={2025},
-      eprint={2510.17603},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2510.17603}, 
+@inproceedings{NEURIPS2025_5e221748,
+ author = {Zhang, Shuyuan and Jiang, ChenHan and Li, Zuoou and Deng, Jiankang},
+ booktitle = {Advances in Neural Information Processing Systems},
+ editor = {D. Belgrave and C. Zhang and H. Lin and R. Pascanu and P. Koniusz and M. Ghassemi and N. Chen},
+ pages = {65116--65144},
+ publisher = {Curran Associates, Inc.},
+ title = {ShapeCraft: LLM Agents for Structured, Textured and Interactive 3D Modeling},
+ url = {https://proceedings.neurips.cc/paper_files/paper/2025/file/5e2217482fa75556f1970be809acd3f8-Paper-Conference.pdf},
+ volume = {38},
+ year = {2025}
 }
 ```
